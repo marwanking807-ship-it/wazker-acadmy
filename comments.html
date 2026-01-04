@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+  <meta charset="UTF-8">
+  <title>التعليقات</title>
+  <link rel="stylesheet" href="style.css">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+</head>
+<body >
+ 
+
+    <nav class="navbar">
+      <a href="register.html">التسجيل</a>
+      <a href="comments.html">التعليقات</a>
+      <a href="certificates.html">الشهادات</a>
+     <a href="index.html">الرئيسية</a>
+</nav>
+
+
+<div class="comment-form">
+  <input id="nameInput" placeholder="اسمك">
+  <textarea id="commentInput" placeholder="اكتب تعليقك"></textarea>
+
+  <div class="stars-input" id="ratingStars">
+    <span data-value="1">★</span>
+    <span data-value="2">★</span>
+    <span data-value="3">★</span>
+    <span data-value="4">★</span>
+    <span data-value="5">★</span>
+  </div>
+
+  <button id="addCommentBtn">إضافة تعليق</button>
+</div>
+
+
+
+<div id="commentsBox"></div>
+
+<div id="averageRating" class="average-rating"></div>
+
+<!-- مودال تعديل التعليق -->
+<div id="editModal" class="modal hidden">
+  <div class="modal-content">
+    <h3>✏️ تعديل التعليق</h3>
+
+    <textarea id="editCommentText"></textarea>
+
+    <div class="stars-input" id="editStars">
+      <span data-value="1">★</span>
+      <span data-value="2">★</span>
+      <span data-value="3">★</span>
+      <span data-value="4">★</span>
+      <span data-value="5">★</span>
+    </div>
+
+    <div class="modal-actions">
+      <button id="saveEdit">💾 حفظ</button>
+      <button onclick="closeModal()">❌ إلغاء</button>
+    </div>
+  </div>
+</div>
+
+
+<script src="comments.js"></script>
+</body>
+</html>
